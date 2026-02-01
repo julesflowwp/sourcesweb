@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Générateur de source web</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 40px;
+}
+input {
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 6px;
+}
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+}
+#resultat {
+    margin-top: 20px;
+    padding: 15px;
+    background: #f4f4f4;
+    border: 1px solid #ccc;
+}
+</style>
+</head>
+
+<body>
+
+<h2>Générateur de référence de site web</h2>
+
+<label>Auteur</label>
+<input id="a">
+
+<label>Titre</label>
+<input id="b">
+
+<label>Éditeur</label>
+<input id="c">
+
+<label>Date de publication</label>
+<input id="d">
+
+<label>Consulté le</label>
+<input id="e">
+
+<label>Heure</label>
+<input id="f">
+
+<label>Lien</label>
+<input id="g">
+
+<button onclick="generer()">Générer la source</button>
+
+<div id="resultat"></div>
+
+<script>
+function generer() {
+    let a = document.getElementById("a").value;
+    let b = document.getElementById("b").value;
+    let c = document.getElementById("c").value;
+    let d = document.getElementById("d").value;
+    let e = document.getElementById("e").value;
+    let f = document.getElementById("f").value;
+    let g = document.getElementById("g").value;
+
+    let reference = a + ". " + b + " [en ligne]. " + c +
+        ", publié le " + d +
+        ", consulté le " + e +
+        " à " + f + ". " + g;
+
+    document.getElementById("resultat").innerText = reference;
+}
+</script>
+
+</body>
+</html>
